@@ -1,0 +1,1 @@
+![demo_style_a](http://fx-onscreen-keyboard.googlecode.com/files/onscreen_a.png)
